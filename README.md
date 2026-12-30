@@ -1,11 +1,3 @@
-## 🎯 Core Competencies
-
-### 1. Data Engineering & Big Data
-- Data Acquisition and Integration
-- ETL/ELT Pipelines
-- Data Processing and Transformation
-- Data Lake Architecture
-- Data Quality and Management
 # François TABI
 
 ### Polytechnic Engineer | Data Engineering | Data Science | Applied AI | Quantitative Modeling
