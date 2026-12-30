@@ -1,5 +1,6 @@
 # François TABI
 
+
 ### Polytechnic Engineer · Big Data · Data Science · Artificial Intelligence
 
 **Engineering data-driven systems. Building intelligent solutions.**
@@ -11,6 +12,8 @@ My work and technical interests span data engineering, statistical learning, qua
 I am particularly interested in transforming complex data into reliable infrastructure, analytical insights and operational intelligence.
 
 ---
+## 📊 GitHub Analytics
+
 
 ## ⚡ Engineering Domains
 
